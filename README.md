@@ -33,3 +33,6 @@ Database
 Database Name: StudentProfilesDB
 
 Screenshot of System Output
+1. Home Page
+   ![Home Page](output%20screenshot/Home%20Page.png)
+3. 
